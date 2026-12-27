@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Remote Key Launcher</string>
+    <string name="desc">Launches the target app with the remote button whose icon is a grid of squares.</string>
+</resources>

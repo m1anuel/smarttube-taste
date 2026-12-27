@@ -1,0 +1,28 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "org.remotehelper.keylauncher"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "org.remotehelper.keylauncher"
+        minSdk 23
+        // Newer target SDK levels can fail to install on some TV sticks (resources.arsc alignment).
+        targetSdk 29
+        versionCode 6
+        versionName "6"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
